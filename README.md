@@ -5,63 +5,65 @@ Read more guidance in the [Document](https://avatar-placeholder.iran.liara.run/)
 -->
 
 **Generate random user profile pictures to use as placeholders for your prototypes and design projects.**
+- 📖 [Documentation](https://avatars-placeholder.het1.paasta.app)
+- 🧪 [Live Demo](https://avatars-placeholder.het1.paasta.app/document)
+  
 **To use the avatars in your project, use the following URLs:**
-
 #### 1) Random avatar
 ```
-https://avatarapi.runflare.run/public
+https://avatar-api.neda1.paasta.app/public
 ```
-<img src="https://avatarapi.runflare.run/public" width="65">
+<img src="https://avatar-api.neda1.paasta.app/public" width="65">
 
 #### 2) Random boy avatar
 ```
-https://avatarapi.runflare.run/public/boy
+https://avatar-api.neda1.paasta.app/public/boy
 ```
-<img src="https://avatarapi.runflare.run/public/boy" width="65">
+<img src="https://avatar-api.neda1.paasta.app/public/boy" width="65">
 
 #### 3) Random girl avatar
 ```
-https://avatarapi.runflare.run/public/girl
+https://avatar-api.neda1.paasta.app/public/girl
 ```
-<img src="https://avatarapi.runflare.run/public/girl" width="65">
+<img src="https://avatar-api.neda1.paasta.app/public/girl" width="65">
 
 #### 4) Unique avatar by id
 Where [ID] is an integer between 0 and 100.
 ```
-https://avatarapi.runflare.run/public/[ID]
+https://avatar-api.neda1.paasta.app/public/[ID]
 ```
 *example: ID=60*
 <br>
 <br>
-<img src="https://avatarapi.runflare.run/public/60" width="65">
+<img src="https://avatar-api.neda1.paasta.app/public/60" width="65">
 
 #### 5) Avatar based on username
 ###### genral
 ```
-https://avatarapi.runflare.run/public?usearname=[value]
+https://avatar-api.neda1.paasta.app/public?usearname=[value]
 ```
 *example: usearname=Jordan*
 <br>
 <br>
-<img src="https://avatarapi.runflare.run/public?username=Jordan" width="65">
+<img src="https://avatar-api.neda1.paasta.app/public?username=Jordan" width="65">
 
 ###### boy
 ```
-https://avatarapi.runflare.run/public/boy?usearname=[value]
+https://avatar-api.neda1.paasta.app/public/boy?usearname=[value]
 ```
 *example: usearname=Scott*
 <br>
 <br>
-<img src="https://avatarapi.runflare.run/public/boy?username=Scott" width="65">
+<img src="https://avatar-api.neda1.paasta.app/public/boy?username=Scott" width="65">
 
 ###### girl
 ```
-https://avatarapi.runflare.run/public/girl?username=[value]
+https://avatar-api.neda1.paasta.app/public/girl?username=[value]
 ```
 *example: username=Angela*
 <br>
 <br>
-<img src="https://avatarapi.runflare.run/public/girl?username=Angela" width="65">
+<img src="https://avatar-api.neda1.paasta.app/public/girl?username=Angela" width="65">
 
 <hr/>
 
@@ -82,12 +84,12 @@ Avatars initials, also known as profile pictures with initials, are typically th
 <br>
 
 ```
-https://avatarapi.runflare.run/username?username=[firstname+lastname]&background=[Hex Color Codes]
+https://avatar-api.neda1.paasta.app/username?username=[firstname+lastname]&background=[Hex Color Codes]
 ```
 *example: username=James+Taylor&background=f4d9b2&color=FF9800*
 <br>
 <br>
-<img src="https://avatarapi.runflare.run/username?username=James+Taylor&background=f4d9b2&color=FF9800" width="65">
+<img src="https://avatar-api.neda1.paasta.app/username?username=James+Taylor&background=f4d9b2&color=FF9800" width="65">
 <hr/>
 
 #### Recommended for development environments, prototypes, and non-critical applications❕
